@@ -6,23 +6,25 @@
   <meta name="description" content="Join CARE SMP — build, explore, grind, choose your job and enjoy Minecraft with a peaceful community.">
   <title>CARE SMP | Build • Play • Enjoy Together</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/care-smp-logo.svg">
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#home">CARE<span>SMP</span></a>
+    <a class="brand" href="#home"><img src="assets/care-smp-logo.svg" alt="CARE SMP logo"></a>
     <nav><a href="#home">Home</a><a href="#features">Features</a><a href="#ranks">Ranks</a><a href="#gallery">Gallery</a><a href="#community">Community</a></nav>
     <a class="nav-join" href="#join">Join the SMP ↗</a>
   </header>
   <main>
     <section class="hero" id="home">
+      <img class="hero-banner" src="assets/care-smp-banner.svg" alt="CARE SMP banner with server IP CARESMP110.aternos.me and CARE FOUNDER">
       <div class="hero-content">
         <p class="eyebrow">YOUR WORLD. YOUR ADVENTURE.</p>
         <h1>Build. Play.<br><span>Enjoy Together.</span></h1>
         <p class="intro">Welcome to CARE SMP — a friendly Minecraft world where you can create amazing builds, choose your own job, grind for powerful gear and make memories with other players.</p>
         <div class="hero-actions"><a class="button primary" href="#join">Join CARE SMP</a><a class="button secondary" href="#features">Explore features</a></div>
         <div class="server-strip">
-          <div><small>SERVER ADDRESS</small><strong>CARESMP110.aternos.me:56592</strong></div>
-          <div><small>JAVA EDITION</small><strong>Version 26.4.1</strong></div>
+          <div><small>SERVER ADDRESS</small><strong>CARESMP110.aternos.me</strong></div>
+          <div><small>JAVA EDITION</small><strong>Server version: Check with staff</strong></div>
           <div><small>BEDROCK EDITION</small><strong>Latest supported version</strong></div>
         </div>
       </div>
@@ -72,7 +74,7 @@
       <p>Open Minecraft, add our server and come build something amazing with us!</p>
       <div class="join-details">
         <div><small>JAVA SERVER IP</small><strong>CARESMP110.aternos.me:56592</strong></div>
-        <div><small>JAVA VERSION</small><strong>26.4.1</strong></div>
+        <div><small>JAVA VERSION</small><strong>Check with staff</strong></div>
         <div><small>BEDROCK</small><strong>Latest supported version</strong></div>
       </div>
       <button class="button primary" type="button" onclick="copyCareSmpIP(this)" style="border:0;cursor:pointer;font:inherit;font-weight:800;margin:10px auto 18px;display:inline-block;padding:14px 26px;">
@@ -81,7 +83,7 @@
       <a class="button secondary" href="https://ig.me/j/ByUtvNqdiRrc4fhn/" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin:8px auto 18px;">📸 JOIN CARE SMP INSTAGRAM GROUP</a>
       <script>
         async function copyCareSmpIP(button) {
-          const serverIP = 'CARESMP110.aternos.me:56592';
+          const serverIP = 'CARESMP110.aternos.me';
           try {
             if (navigator.clipboard && window.isSecureContext) {
               await navigator.clipboard.writeText(serverIP);
@@ -104,7 +106,7 @@
       <p class="friendly-note">See you in CARE SMP. Build • Play • Enjoy Together!</p>
     </section>
   </main>
-  <footer><a class="brand" href="#home">CARE<span>SMP</span></a><p>Made for players, builders and good vibes.</p><small>© 2026 CARE SMP. All rights reserved.</small></footer>
+  <footer><a class="brand" href="#home"><img src="assets/care-smp-logo.svg" alt="CARE SMP logo"></a><p>Owner &amp; Founder: <strong>CARE FOUNDER</strong> · Made for players, builders and good vibes.</p><small>© 2026 CARE SMP. All rights reserved.</small></footer>
 <!-- CARE SMP Vercel deployment trigger: latest gallery and website updates -->
 </body>
 </html>
