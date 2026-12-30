@@ -19,3 +19,26 @@ footer{padding:30px 8%;text-align:center;border-top:1px solid #203923;color:var(
 .hero-banner{display:block;width:100%;max-height:430px;object-fit:cover;border:1px solid #5ee900;border-radius:18px;box-shadow:0 0 32px #48db0033;margin:0 auto 42px}
 .hero-content{max-width:1000px;margin:0 auto}
 @media(max-width:760px){.brand img{width:145px}.hero{padding:22px 5% 65px}.hero-banner{border-radius:10px;margin-bottom:28px}}
+
+/* Extra CARE SMP polish: neon glow, depth, motion and responsive layout */
+:root{--green:#9cff24;--green2:#36ed00;--panel:#0d1910}
+body{background:radial-gradient(ellipse at 50% 0%,#102a13 0%,#070b08 48%);background-attachment:fixed}
+.site-header{backdrop-filter:blur(14px);background:#050a07ed;box-shadow:0 5px 24px #0008}
+.nav-join,.button{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.nav-join:hover,.button:hover{transform:translateY(-3px);box-shadow:0 0 28px #7bff4c77}
+.hero-banner{max-height:none;aspect-ratio:1600/560;object-fit:cover;animation:bannerGlow 5s ease-in-out infinite alternate}
+@keyframes bannerGlow{from{box-shadow:0 0 18px #48db0022}to{box-shadow:0 0 42px #70ff3c66}}
+.section{position:relative}
+.section:nth-of-type(even){background:linear-gradient(180deg,#0a120c,#080e0a)}
+.feature-card{box-shadow:0 12px 30px #0004;position:relative;overflow:hidden}
+.feature-card:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(transparent,var(--green),transparent);opacity:.6}
+.feature-card:hover{box-shadow:0 14px 34px #57e90020}
+.gallery-grid figure{box-shadow:0 12px 28px #0005;transition:transform .25s,border-color .25s,box-shadow .25s}
+.gallery-grid figure:hover{transform:translateY(-7px);border-color:var(--green);box-shadow:0 15px 35px #55ed0030}
+.gallery-grid img{transition:transform .45s}
+.gallery-grid figure:hover img{transform:scale(1.045)}
+.community{border-top:1px solid #244d22;border-bottom:1px solid #244d22}
+.join-section{background:radial-gradient(ellipse at 50% 0%,#17371a,#0a110c 70%)}
+.server-strip div,.join-details div{box-shadow:inset 0 0 20px #61f0000c}
+@media(max-width:760px){.hero-banner{aspect-ratio:16/9;object-fit:contain;background:#050a07}.hero{padding-top:18px}.brand img{max-width:42vw}nav{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
