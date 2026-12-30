@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061009"/><stop offset=".55" stop-color="#102d12"/><stop offset="1" stop-color="#020503"/></linearGradient><linearGradient id="neon"><stop stop-color="#caff39"/><stop offset="1" stop-color="#26c900"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1600" height="560" fill="url(#bg)"/>
+<g opacity=".55" fill="#17471d"><path d="M0 350 150 190 260 320 390 135 520 330 660 180 800 350V560H0Z"/><path d="M980 360 1120 170 1240 330 1380 130 1600 350V560H980Z"/></g>
+<g stroke="#5be500" stroke-width="5" fill="none" opacity=".7"><path d="M0 25H1600M0 535H1600"/><path d="M40 60h230M1330 60h230"/></g>
+<g filter="url(#glow)"><text x="800" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="125" font-weight="900" fill="#f5fff4" stroke="#152119" stroke-width="10" paint-order="stroke">CARE</text><text x="800" y="315" text-anchor="middle" font-family="Arial,sans-serif" font-size="145" font-weight="900" fill="url(#neon)" stroke="#12300c" stroke-width="10" paint-order="stroke">SMP</text></g>
+<text x="800" y="370" text-anchor="middle" font-family="Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="8" fill="#eaffdf">SURVIVE • BUILD • EXPLORE • TOGETHER</text>
+<rect x="100" y="410" width="1400" height="105" rx="22" fill="#030704" stroke="#74f20b" stroke-width="5"/>
+<text x="150" y="455" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#b6ff61">SERVER IP</text><text x="150" y="492" font-family="Arial,sans-serif" font-size="42" font-weight="900" fill="#fff">CARESMP110.aternos.me</text>
+<path d="M900 430V495" stroke="#69e900" stroke-width="4"/>
+<text x="970" y="455" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#b6ff61">OWNER / FOUNDER</text><text x="970" y="495" font-family="Arial,sans-serif" font-size="42" font-weight="900" fill="#78f500">CARE FOUNDER</text>
+</svg>
