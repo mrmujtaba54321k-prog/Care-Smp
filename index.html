@@ -54,15 +54,26 @@
         <div><small>JAVA VERSION</small><strong>26.4.1</strong></div>
         <div><small>BEDROCK</small><strong>Latest supported version</strong></div>
       </div>
-      <button class="button primary" type="button" onclick="copyCareSmpIP(this)">Copy Server IP</button>
+      <button class="button primary" type="button" onclick="copyCareSmpIP(this)" style="border:0;cursor:pointer;font:inherit;font-weight:800;margin:10px auto 18px;display:inline-block;padding:14px 26px;">
+        📋 COPY SERVER IP
+      </button>
       <script>
         async function copyCareSmpIP(button) {
           const serverIP = 'CARESMP110.aternos.me:56592';
           try {
-            await navigator.clipboard.writeText(serverIP);
-            const originalText = button.textContent;
-            button.textContent = 'IP COPIED!';
-            setTimeout(() => button.textContent = originalText, 2200);
+            if (navigator.clipboard && window.isSecureContext) {
+              await navigator.clipboard.writeText(serverIP);
+            } else {
+              const field = document.createElement('textarea');
+              field.value = serverIP;
+              field.style.position = 'fixed';
+              field.style.opacity = '0';
+              document.body.appendChild(field);
+              field.select();
+              document.execCommand('copy');
+              field.remove();
+            }
+            button.textContent = '✓ IP COPIED!';
           } catch (error) {
             window.prompt('Copy CARE SMP server IP:', serverIP);
           }
