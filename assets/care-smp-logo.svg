@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 180">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#c8ff38"/><stop offset="1" stop-color="#28bd00"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="520" height="180" rx="28" fill="#050a06" stroke="#70ed16" stroke-width="5"/>
+<path d="M62 48 L78 17 L99 43 L122 8 L144 44 L166 17 L181 58 L160 80 L83 80Z" fill="url(#g)" stroke="#d6ff76" stroke-width="4" filter="url(#glow)"/>
+<path d="M73 79H171L157 132H87Z" fill="#111a12" stroke="#8cff19" stroke-width="5"/>
+<text x="122" y="119" font-family="Arial,sans-serif" font-weight="900" font-size="37" text-anchor="middle" fill="#f5fff1">C</text>
+<text x="205" y="91" font-family="Arial,sans-serif" font-weight="900" font-size="64" fill="#f4fff4" stroke="#152019" stroke-width="2" paint-order="stroke">CARE</text>
+<text x="207" y="148" font-family="Arial,sans-serif" font-weight="900" font-size="48" fill="url(#g)">SMP</text>
+</svg>
