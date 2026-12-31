@@ -4,7 +4,10 @@ from discord.ext import commands
 from openai import OpenAI
 
 DISCORD_TOKEN = os.environ["DISCORD_TOKEN"]
-ai = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
+ai = OpenAI(
+    api_key=os.environ["GROQ_API_KEY"],
+    base_url="https://api.groq.com/openai/v1"
+)
 
 intents = discord.Intents.default()
 intents.members = True
@@ -32,9 +35,9 @@ async def on_member_join(member):
     channel = discord.utils.get(member.guild.text_channels, name="welcome")
     if channel:
         await channel.send(
-            f"👑 Welcome {member.mention} to **CARE SMP**!\n"
-            "Read the rules and get ready to play.\n"
-            "🌐 Server IP: `caresmp110.mcsh.gg`\n"
+            f"👑 Welcome {member.mention} to **CARE SMP**!\\n"
+            "Read the rules and get ready to play.\\n"
+            "🌐 Server IP: `caresmp110.mcsh.gg`\\n"
             "🔗 Website: https://caresmp.vercel.app/"
         )
 
@@ -42,12 +45,16 @@ async def on_member_join(member):
 async def ask(interaction: discord.Interaction, question: str):
     await interaction.response.defer(thinking=True)
     try:
-        result = ai.responses.create(
-            model="gpt-4.1-mini",
-            instructions=SYSTEM_PROMPT,
-            input=question
+        result = ai.chat.completions.create(
+            model="openai/gpt-oss-120b",
+            messages=[
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": question}
+            ],
+            max_tokens=700
         )
-        answer = result.output_text.strip() or "Sorry, I couldn't create an answer."
+        answer = (result.choices[0].message.content or "").strip()
+        answer = answer or "Sorry, I couldn't create an answer."
         await interaction.followup.send(answer[:1900])
     except Exception as exc:
         print(f"AI request failed: {exc}")
